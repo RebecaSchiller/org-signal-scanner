@@ -18,7 +18,7 @@ Reads what's happening inside an organization right now, so the user understands
    - Mergers or acquisitions
    - New program, product, or initiative launches
    - Major press coverage, positive or negative
-   Prioritize primary sources — the org's own press releases, SEC filings or Form 990s where relevant, direct quotes from leadership. Use trade press or local news to fill gaps, and note explicitly when a claim comes only from a secondary source.
+   Prioritize primary sources — the org's own press releases, SEC filings or Form 990s where relevant, direct quotes from leadership. Use trade press or local news to fill gaps, and note explicitly when a claim comes only from a secondary source. Cite pages you actually opened, not search snippets. Give each finding the date of the event, not only the date of the article, and flag anything older than 12 months as possibly out of date.
 
 3. **Read the "why now."** Cross-reference the timing of what the user is pursuing against what turned up in step 2. Is this a replacement hire after a departure? A new role created by fresh funding? A team rebuilding after a layoff? Show the reasoning, not just a conclusion, and say plainly if the evidence is too thin to conclude anything.
 
@@ -29,12 +29,14 @@ Reads what's happening inside an organization right now, so the user understands
 6. **Self-check before delivering:**
    - Every dated claim has a source
    - Inference is clearly separated from what a source actually stated
+   - Anything that cannot be verified says "I cannot confirm this" instead of being stated
+   - Layoffs and departures are reported at the organization level or for named senior leaders only; individual employees below leadership are not named
    - No em dashes
    - If little or nothing turned up, that's stated directly rather than padded with generic or outdated filler
 
 ## Output format
 
-Deliver inline in chat:
+Deliver inline in chat. Start with the date the scan was run:
 
 - **Recent developments:** dated bullet list, each with a source
 - **Read on timing ("why now"):** 2-4 sentences, reasoning shown
